@@ -10,14 +10,16 @@
 
 Please **do not report security vulnerabilities through public GitHub issues**.
 
-If you discover a security issue or vulnerability in `system-explorer`, please report it via GitHub Security Advisories or contact:
+If you discover a security issue or vulnerability in `system-explorer`, please report it via [GitHub Private Vulnerability Reporting](https://github.com/open201miles/system-explorer/security/advisories/new).
 
-- **Security Team**: `security@ellmos.ai` / `security@open-bricks.org`
-- **Maintainer**: `support@lukasgeiger.com` / `lukas@open-bricks.org`
+- **Fallback if the link above shows no reporting form** (private reporting is not enabled for this repository): open a [detail-free security contact request](https://github.com/open201miles/system-explorer/issues/new?title=Security%20contact%20request) that contains only the words "Security contact request" - no vulnerability details, logs, paths or data. A maintainer will then arrange a private channel.
+- There is currently no monitored security mailbox; please do not report by e-mail and never put vulnerability details into a public issue.
 
 Please include detailed steps to reproduce the vulnerability and any relevant logs or evidence payloads.
 
 ### Response SLA
+
+These are best-effort maintainer targets, not a contractual guarantee.
 
 - **Acknowledgment:** Within 48 hours
 - **Initial Assessment & Triage:** Within 5 business days
@@ -48,14 +50,16 @@ Please include detailed steps to reproduce the vulnerability and any relevant lo
 
 Bitte **melden Sie Sicherheitslücken nicht über öffentliche GitHub-Issues**.
 
-Wenn Sie eine Schwachstelle in `system-explorer` entdecken, melden Sie diese bitte über GitHub Security Advisories oder kontaktieren Sie:
+Wenn Sie eine Schwachstelle in `system-explorer` entdecken, melden Sie diese bitte über [GitHub Private Vulnerability Reporting](https://github.com/open201miles/system-explorer/security/advisories/new).
 
-- **Sicherheitsteam**: `security@ellmos.ai` / `security@open-bricks.org`
-- **Maintainer**: `support@lukasgeiger.com` / `lukas@open-bricks.org`
+- **Ausweichweg, falls der Link oben kein Meldeformular zeigt** (private Meldungen sind für dieses Repository nicht aktiviert): eine [detailfreie Sicherheitskontakt-Anfrage](https://github.com/open201miles/system-explorer/issues/new?title=Security%20contact%20request) eröffnen, die nur die Worte „Security contact request“ enthält - keine Schwachstellendetails, Logs, Pfade oder Daten. Ein Maintainer vereinbart dann einen vertraulichen Kanal.
+- Derzeit gibt es kein überwachtes Postfach für Sicherheitsmeldungen; bitte nicht per E-Mail melden und niemals Schwachstellendetails in ein öffentliches Issue schreiben.
 
 Bitte fügen Sie eine Beschreibung der Schritte zur Reproduktion sowie relevante Logs oder Belegstrukturen bei.
 
 ### Reaktionszeiten (SLA)
+
+Dies sind Best-Effort-Ziele der Maintainer, keine vertragliche Zusage.
 
 - **Empfangsbestätigung:** Innerhalb von 48 Stunden
 - **Ersteinschätzung & Triage:** Innerhalb von 5 Werktagen

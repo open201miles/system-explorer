@@ -771,9 +771,9 @@ python -m compileall -q src tests
 ## Statutory Disclaimer & Security Response SLA (§ 521 BGB)
 
 ### 48-Hour Security Response SLA
-In accordance with `INV-SLA-10`, security vulnerabilities are acknowledged within 48 hours and formally triaged within 5 business days:
-- **Security Contacts**: `security@ellmos.ai`, `security@open-bricks.org`, `support@lukasgeiger.com`
-- **Coordinated Disclosure**: Reports submitted via GitHub Security Advisories or direct PGP-encrypted security contacts.
+In accordance with `INV-SLA-10`, the target is to acknowledge security vulnerabilities within 48 hours and to triage them within 5 business days (best-effort, not a contractual guarantee):
+- **Security Contacts**: no monitored mailbox; use GitHub Private Vulnerability Reporting or the detail-free fallback in `SECURITY.md`.
+- **Coordinated Disclosure**: Reports submitted via GitHub Private Vulnerability Reporting.
 
 ### Haftungsausschluss / German Statutory Disclaimer (§ 521 BGB)
 Die Bereitstellung dieser Software erfolgt unentgeltlich im Rahmen eines Gefälligkeitsverhältnisses. Gemäß § 521 BGB haftet der Urheber ausschließlich für Vorsatz und grobe Fahrlässigkeit. Jegliche Haftung für leichte Fahrlässigkeit, Folgeschäden sowie Datenverlust im Zusammenhang mit dem Betrieb oder der Auswertung von Systemkarten ist ausgeschlossen.

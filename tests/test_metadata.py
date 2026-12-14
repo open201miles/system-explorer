@@ -54,10 +54,10 @@ class SystemExplorerMetadataTests(unittest.TestCase):
         self.assertIn("## English", security_text)
         self.assertIn("## Deutsch", security_text)
 
-        # Contact addresses
-        self.assertIn("security@ellmos.ai", security_text)
-        self.assertIn("security@open-bricks.org", security_text)
-        self.assertIn("support@lukasgeiger.com", security_text)
+        # No dead mailboxes; detail-free fallback while PVR is disabled (EN + DE)
+        for dead in ("security@ellmos.ai", "security@open-bricks.org", "support@lukasgeiger.com", "lukas@open-bricks.org"):
+            self.assertNotIn(dead, security_text)
+        self.assertEqual(security_text.count("title=Security%20contact%20request"), 2)
 
         # Architectural guarantees
         self.assertIn("Zero-Egress", security_text)
@@ -705,7 +705,8 @@ class SystemExplorerMetadataTests(unittest.TestCase):
         self.assertIn("INV-SLA-10", content)
         self.assertIn("RunAsInvoker", content)
         self.assertIn("§ 521 BGB", content)
-        self.assertIn("security@ellmos.ai", content)
+        self.assertNotIn("security@ellmos.ai", content)
+        self.assertIn("security/advisories/new", content)
         self.assertIn("T-20260920-167562623", content)
 
     def test_pyproject_contributing_url_and_license_files(self) -> None:
@@ -765,8 +766,9 @@ class SystemExplorerMetadataTests(unittest.TestCase):
         self.assertIn("Contributor Covenant", content)
         self.assertIn("## English", content)
         self.assertIn("## Deutsch", content)
-        self.assertIn("security@ellmos.ai", content)
-        self.assertIn("security@open-bricks.org", content)
+        self.assertNotIn("security@ellmos.ai", content)
+        self.assertNotIn("support@lukasgeiger.com", content)
+        self.assertEqual(content.count("title=Conduct%20contact%20request"), 2)
 
     def test_issue_templates_present(self) -> None:
         """Verify GitHub issue templates exist with Local-First and Zero-Egress checks."""

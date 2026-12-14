@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- 2026-12-14: Sicherheitsmeldeweg: Die nicht zustellbaren Adressen sind aus `SECURITY.md`, `CODE_OF_CONDUCT.md`, `CONTRIBUTING.md`, `README.md`, `README_de.md` und `THIRD_PARTY_LICENSES.txt` entfernt. Meldungen laufen über GitHub Private Vulnerability Reporting; solange das Formular nicht aktiviert ist, gilt eine detailfreie "Security contact request"-Anfrage als Ausweichweg. Reaktionszeiten sind Best-Effort-Ziele. Vertragstests prüfen die neue Formulierung; ältere Einträge bleiben historisch.
+
 - 2026-11-22: Explizite Software-Endpoint-Registry für OCEAN Full Dev (Rebase von `ec50c92` auf `0.4.2`).
   - Neue read-only CLI `software-endpoints` mit optionalem, eng begrenztem `--refresh` der konfigurierten Software-Ressourcen.
   - Deterministische, inhaltsgehashte Projektion `system-explorer.software-endpoint-registry.v1` mit Ressourcen, Schnittstellen, Funktionen, Akteuren, LLM-Bereitschaft und beobachtetem Installationsstatus.

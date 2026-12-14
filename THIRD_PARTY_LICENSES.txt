@@ -40,7 +40,7 @@ INV-SCOP-06   | Strict Scope & Host Isolation       | Host binding verification 
 INV-ED25519-07| Cryptographic Receipt Integrity     | cryptography Ed25519 engine            | Apache-2 / BSD-3
 INV-TIME-08   | Bounded Scan Time & Rollback        | Transactional SQLite with time budget  | PSFL-2.0 / MIT
 INV-CROSS-09  | Cross-Platform Parity & Sync Defense| .gitignore, multi-agent lock protocols | PSFL-2.0 / MIT
-INV-SLA-10    | 48h Response / 5d Triage SLA        | SECURITY.md (security@open-bricks.org) | MIT
+INV-SLA-10    | 48h Response / 5d Triage SLA        | SECURITY.md (GitHub PVR / fallback)  | MIT
 
 ================================================================================
 3. ZERO-COPYLEFT ISOLATION GUARANTEE & RUNASINVOKER CERTIFICATION

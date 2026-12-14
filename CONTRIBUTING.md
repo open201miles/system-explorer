@@ -69,11 +69,7 @@ Da dieses Softwareprojekt unentgeltlich als Open-Source-Software bereitgestellt 
 
 ### Sicherheits-SLA & Kontakt
 
-Verbindliche Sicherheits-SLA: 48 Stunden Reaktionszeit auf Meldungen, 5 Tage Triage-Frist. Sicherheitsrelevante Schwachstellen bitte vertraulich melden an:
-- `security@ellmos.ai`
-- `security@open-bricks.org`
-- `support@lukasgeiger.com`
-- `lukas@open-bricks.org`
+Best-Effort-Ziele: 48 Stunden Reaktionszeit auf Meldungen, 5 Tage Triage-Frist (keine vertragliche Zusage). Sicherheitsrelevante Schwachstellen bitte vertraulich über [GitHub Private Vulnerability Reporting](https://github.com/open201miles/system-explorer/security/advisories/new) melden; ist das Formular nicht verfügbar, gilt der detailfreie Ausweichweg aus [SECURITY.md](SECURITY.md). Es gibt kein überwachtes Sicherheitspostfach.
 
 ### Version-Freeze-Disziplin (T-20260920-167562623)
 
@@ -162,11 +158,7 @@ As this software project is provided free of charge as open-source software, lia
 
 ### Security Response SLA & Contact
 
-Enterprise coordinated vulnerability disclosure: 48-hour initial response, 5-day triage window. Please report security issues confidentially to:
-- `security@ellmos.ai`
-- `security@open-bricks.org`
-- `support@lukasgeiger.com`
-- `lukas@open-bricks.org`
+Coordinated vulnerability disclosure with best-effort targets (48-hour initial response, 5-day triage window; not a contractual guarantee). Please report security issues confidentially through [GitHub Private Vulnerability Reporting](https://github.com/open201miles/system-explorer/security/advisories/new); if that form is unavailable, use the detail-free fallback described in [SECURITY.md](SECURITY.md). There is no monitored security mailbox.
 
 ### Version-Freeze Discipline (T-20260920-167562623)
 

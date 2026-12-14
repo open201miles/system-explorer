@@ -788,9 +788,9 @@ python -m compileall -q src tests
 ## Gesetzlicher Haftungsausschluss & Reaktions-SLA (§ 521 BGB)
 
 ### 48-Stunden-Sicherheitsreaktions-SLA
-Gemäß `INV-SLA-10` werden Sicherheitsmeldungen innerhalb von 48 Stunden bestätigt und innerhalb von 5 Werktagen formell bewertet:
-- **Sicherheitskontakte**: `security@ellmos.ai`, `security@open-bricks.org`, `support@lukasgeiger.com`
-- **Koordinierte Offenlegung**: Einreichung über GitHub Security Advisories oder direkte PGP-verschlüsselte Sicherheitskontakte.
+Gemäß `INV-SLA-10` ist das Ziel, Sicherheitsmeldungen innerhalb von 48 Stunden zu bestätigen und innerhalb von 5 Werktagen zu bewerten (Best-Effort, keine vertragliche Zusage):
+- **Sicherheitskontakte**: kein überwachtes Postfach; GitHub Private Vulnerability Reporting oder den detailfreien Ausweichweg aus `SECURITY.md` nutzen.
+- **Koordinierte Offenlegung**: Einreichung über GitHub Private Vulnerability Reporting.
 
 ### Haftungsausschluss / German Statutory Disclaimer (§ 521 BGB)
 Die Bereitstellung dieser Software erfolgt unentgeltlich im Rahmen eines Gefälligkeitsverhältnisses. Gemäß § 521 BGB haftet der Urheber ausschließlich für Vorsatz und grobe Fahrlässigkeit. Jegliche Haftung für leichte Fahrlässigkeit, Folgeschäden sowie Datenverlust im Zusammenhang mit dem Betrieb oder der Auswertung von Systemkarten ist ausgeschlossen.

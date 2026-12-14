@@ -41,11 +41,9 @@ This Code of Conduct applies within all community spaces, and also applies when 
 
 ### Enforcement
 
-Instances of abusive, harassing, or otherwise unacceptable behavior may be reported to the project team responsible for enforcement at:
+Instances of abusive, harassing, or otherwise unacceptable behavior may be reported to the project team responsible for enforcement through:
 
-- `security@ellmos.ai`
-- `security@open-bricks.org`
-- `support@lukasgeiger.com`
+- a [detail-free conduct contact request](https://github.com/open201miles/system-explorer/issues/new?title=Conduct%20contact%20request) (issue without details); a maintainer will then arrange a private channel.
 
 All complaints will be reviewed and investigated promptly and fairly. All project maintainers are obligated to respect the privacy and security of the reporter of any incident.
 
@@ -92,11 +90,9 @@ Dieser Verhaltenskodex gilt in allen Bereichen des Projekts sowie dann, wenn ein
 
 ### Meldung von Verstößen
 
-Vorfälle von missbräuchlichem, belästigendem oder anderweitig inakzeptablem Verhalten können an das Projektteam gemeldet werden:
+Vorfälle von missbräuchlichem, belästigendem oder anderweitig inakzeptablem Verhalten können an das Projektteam gemeldet werden über:
 
-- `security@ellmos.ai`
-- `security@open-bricks.org`
-- `support@lukasgeiger.com`
+- eine [detailfreie Kontaktanfrage](https://github.com/open201miles/system-explorer/issues/new?title=Conduct%20contact%20request) (Issue ohne Details); ein Maintainer vereinbart dann einen vertraulichen Kanal.
 
 Alle Meldungen werden zeitnah, vertraulich und fair geprüft. Alle Maintainer sind verpflichtet, die Privatsphäre und Sicherheit der meldenden Person zu schützen.
 

@@ -17,7 +17,9 @@ If you discover a security issue or vulnerability in `system-explorer`, please r
 
 Please include detailed steps to reproduce the vulnerability and any relevant logs or evidence payloads.
 
-### Response Targets (best-effort, not a contractual guarantee)
+### Response SLA
+
+These are best-effort maintainer targets, not a contractual guarantee.
 
 - **Acknowledgment:** Within 48 hours
 - **Initial Assessment & Triage:** Within 5 business days
@@ -55,7 +57,9 @@ Wenn Sie eine Schwachstelle in `system-explorer` entdecken, melden Sie diese bit
 
 Bitte fügen Sie eine Beschreibung der Schritte zur Reproduktion sowie relevante Logs oder Belegstrukturen bei.
 
-### Reaktionsziele (Best-Effort, keine vertragliche Zusage)
+### Reaktionszeiten (SLA)
+
+Dies sind Best-Effort-Ziele der Maintainer, keine vertragliche Zusage.
 
 - **Empfangsbestätigung:** Innerhalb von 48 Stunden
 - **Ersteinschätzung & Triage:** Innerhalb von 5 Werktagen

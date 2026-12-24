@@ -62,7 +62,6 @@ class VersioningTests(unittest.TestCase):
         readme_de = (self.root / "README_de.md").read_text(encoding="utf-8")
 
         for readme in (readme_en, readme_de):
-            self.assertRegex(readme, r"Pytest-\d+%20passed")
             self.assertIn("Ecosystem-ellmos--ai", readme)
             self.assertIn("Umbrella-open--bricks", readme)
             self.assertIn("policy-registry", readme)

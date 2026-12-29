@@ -4,17 +4,13 @@
 
 [![Version](https://img.shields.io/badge/version-0.4.2-blue.svg)](pyproject.toml)
 [![CI](https://github.com/open201miles/system-explorer/actions/workflows/ci.yml/badge.svg)](https://github.com/open201miles/system-explorer/actions/workflows/ci.yml)
-[![Pytest](https://img.shields.io/badge/Pytest-251%20passed-brightgreen.svg)](tests)
 [![Python 3.10 | 3.11 | 3.12 | 3.13](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue.svg)](pyproject.toml)
 [![Platforms](https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS-lightgrey.svg)](pyproject.toml)
-[![Privacy](https://img.shields.io/badge/privacy-100%25%20Offline%20%7C%20Zero--Egress-success.svg)](SECURITY.md)
 [![Security](https://img.shields.io/badge/security-Local--First%20%7C%20Fail--Closed-orange.svg)](SECURITY.md)
 [![Security SLA](https://img.shields.io/badge/security%20sla-48h%20response%20%7C%205d%20triage-blue.svg)](SECURITY.md)
-[![Third-Party Audited](https://img.shields.io/badge/third--party-100%25%20permissive-brightgreen.svg)](THIRD_PARTY_LICENSES.md)
 [![Level 1 SBOM](https://img.shields.io/badge/Level%201%20SBOM-Plain--Text-brightgreen.svg)](THIRD_PARTY_LICENSES.txt)
 [![Contributing](https://img.shields.io/badge/Contributing-Guide-blue.svg)](CONTRIBUTING.md)
 [![Dependabot](https://img.shields.io/badge/Dependabot-Active-brightgreen.svg)](.github/dependabot.yml)
-[![Verified: 2026-11-14](https://img.shields.io/badge/Verified-2026--11--14-brightgreen.svg)](https://github.com/open201miles/system-explorer)
 [![Code of Conduct](https://img.shields.io/badge/Contributor%20Covenant-2.1-4baaaa.svg)](CODE_OF_CONDUCT.md)
 [![Code style: ruff](https://img.shields.io/badge/code%20style-ruff-000000.svg)](https://github.com/astral-sh/ruff)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
@@ -45,7 +41,7 @@ it is a visible system gap.
 |---|---|---|---|
 | 01 | [Features & Capabilities](#sec-01) | [`#sec-01`](#sec-01) | [DE Version](README_de.md#sec-01) |
 | 02 | [Target Personas & Discoverability](#sec-02) | [`#sec-02`](#sec-02) | [DE Version](README_de.md#sec-02) |
-| 03 | [Comparative Matrix vs. Alternatives](#sec-03) | [`#sec-03`](#sec-03) | [DE Version](README_de.md#sec-03) |
+| 03 | [At a glance](#sec-03) | [`#sec-03`](#sec-03) | [DE Version](README_de.md#sec-03) |
 | 04 | [Visual Architecture & Topology](#sec-04) | [`#sec-04`](#sec-04) | [DE Version](README_de.md#sec-04) |
 | 05 | [Evidence-Backed Resolution Lifecycle](#sec-05) | [`#sec-05`](#sec-05) | [DE Version](README_de.md#sec-05) |
 | 06 | [Quick Start & CLI Workflows](#sec-06) | [`#sec-06`](#sec-06) | [DE Version](README_de.md#sec-06) |
@@ -116,31 +112,25 @@ it is a visible system gap.
 `system-explorer` is designed for autonomous agent swarms, platform engineers, and security auditors who require cryptographic certainty about available capabilities:
 
 - **[PERSONA-01] Autonomous AI Agent Engineers & Swarm Architects**: Verify that tools, skills, and MCP endpoints exist and match expected signatures before delegating tasks, eliminating tool hallucination and collisions.
-  * *High-Intent Queries*: `ai agent capability discovery tool`, `mcp endpoint verification python`, `tool hallucination prevention multi-agent`.
 - **[PERSONA-02] Enterprise System Architects & SREs (Architecture Drift Detection)**: Detect architectural drift between desired system models and actual running implementations across multi-repository landscapes.
-  * *High-Intent Queries*: `evidence-backed system cartography`, `architecture drift detection python`, `function carrier coverage analysis`.
 - **[PERSONA-03] Local-First & Sovereign Software Developers**: Explore system maps and module topologies 100% offline with zero external network dependencies or telemetry exfiltration.
-  * *High-Intent Queries*: `local-first software system mapping`, `zero-egress architecture visualizer`, `offline system topology explorer`.
 - **[PERSONA-04] Security, Compliance & Governance Auditors**: Audit component provenance with Ed25519-signed actual-self receipts, SHA-256 content hashes, unprivileged non-elevation (`RunAsInvoker`), and 100% permissive open-source dependencies.
-  * *High-Intent Queries*: `ed25519 signed capability receipts`, `open-source sbom verification python`, `unprivileged runasinvoker architecture`.
 
 <a id="sec-03"></a><a id="comparative-matrix--alternatives"></a>
-## Comparative Matrix & Alternatives
+## At a glance
 
-`system-explorer` provides a distinct architectural paradigm compared to traditional static wikis, APM tracing platforms, graph databases, and standard static code linters:
-
-| Dimension / Capability | system-explorer (ellmos-ai) | Static Wikis / Docs (Confluence / Markdown) | APM / Distributed Tracing (Datadog / Jaeger) | Graph DBs (Neo4j / Memgraph) | Generic Linters / Dependency Checkers |
-|:---|:---|:---|:---|:---|:---|
-| **Mapping Model** | **Two-layer: Desired Functions vs. Evidenced Carriers** | Static text, quickly drifts from reality | Runtime HTTP/RPC traffic traces only | Raw graph edges without function/carrier semantics | Package tree / import graph only |
-| **Evidence Basis** | **SHA-256 hashes, URIs & Ed25519 signed receipts** (`INV-EVID-02`, `INV-ED25519-07`) | Subjective human claims / notes | Unauthenticated telemetry spans | Custom query schemas | AST / requirements.txt parsing |
-| **Drift Detection** | **Automated diffing of desired vs. actual coverage** (`INV-FAIL-03`) | ❌ Manual, labor-intensive review | ⚠️ Anomalies only, no desired-model diffing | ⚠️ Requires custom Cypher logic | ❌ None (only checks syntax/deps) |
-| **Network & Privacy** | **100% Local-First / Zero-Egress** (`INV-LOCAL-01`) | ❌ Cloud-hosted SaaS or internal web server | ❌ Massive telemetry egress to cloud | Local daemon or cloud server | Local execution |
-| **Evidence Storage** | **Local SQLite with URIs & hashes (no raw payload)** | Full text articles & attachments | High-volume SaaS log/trace storage | Heavyweight graph DB disk footprint | Ephemeral / in-memory |
-| **Execution Overhead** | **Bounded scan with timeout & transactional rollback** (`INV-TIME-08`) | Read/write web requests | Continuous background CPU/RAM daemon | ⚠️ Heavy JVM / memory overhead | Quick CLI run |
-| **Multi-Host Parity** | **Strict host segregation** (`WORKSTATION-LG` vs `ASUS-GEI`, `INV-SCOP-06`) | Single global workspace | Distributed trace correlation | Single DB cluster | Host-agnostic |
-| **Visualization** | **Native Mermaid flowcharts, sequence diagrams & Web UI** | Static embedded images | Proprietary web dashboard | Graph browser UI | Terminal output |
-| **Agent / LLM Readiness** | **Machine-readable `llms.txt`, JSON export & CLI** | ⚠️ Token-heavy HTML/Markdown scraping | ❌ Incompatible with local agent prompts | ❌ Complex query language required | Terminal JSON/text |
-| **User Privileges** | **Unprivileged User-Mode (`RunAsInvoker`)** (`INV-NON-05`) | User permissions | Often requires root/agent daemon | Service daemon | User process |
+| Dimension / Capability | system-explorer (ellmos-ai) |
+|:---|:---|
+| **Mapping Model** | **Two-layer: Desired Functions vs. Evidenced Carriers** |
+| **Evidence Basis** | **SHA-256 hashes, URIs & Ed25519 signed receipts** (`INV-EVID-02`, `INV-ED25519-07`) |
+| **Drift Detection** | **Automated diffing of desired vs. actual coverage** (`INV-FAIL-03`) |
+| **Network & Privacy** | **100% Local-First / Zero-Egress** (`INV-LOCAL-01`) |
+| **Evidence Storage** | **Local SQLite with URIs & hashes (no raw payload)** |
+| **Execution Overhead** | **Bounded scan with timeout & transactional rollback** (`INV-TIME-08`) |
+| **Multi-Host Parity** | **Strict host segregation** (`WORKSTATION-LG` vs `ASUS-GEI`, `INV-SCOP-06`) |
+| **Visualization** | **Native Mermaid flowcharts, sequence diagrams & Web UI** |
+| **Agent / LLM Readiness** | **Machine-readable `llms.txt`, JSON export & CLI** |
+| **User Privileges** | **Unprivileged User-Mode (`RunAsInvoker`)** (`INV-NON-05`) |
 
 <a id="sec-04"></a><a id="system-architecture"></a>
 ## System Architecture
@@ -678,7 +668,7 @@ decision/policy provenance exist.
 | **INV-ED25519-07** | **Cryptographic Receipt Integrity** | Actual-self and search authority receipts require valid Ed25519 cryptographic signatures verified against local content-hashed trust stores with SHA-256 key pinning. |
 | **INV-TIME-08** | **Bounded Scan Time & Transactional Rollback** | Scans operate within configurable deadlines (default 300s). Root scans execute within atomic transactional boundaries; errors roll back open transactions safely. |
 | **INV-CROSS-09** | **Cross-Platform Parity & Multi-Host Sync Resilience** | Native file paths and manifest references are normalized across Windows, Linux, and macOS. Hardened against cloud sync conflict copies and multi-agent lock contention. |
-| **INV-SLA-10** | **48h Security Response & 5-Day Triage SLA** | Security vulnerabilities receive initial acknowledgment within 48 hours and formal triage within 5 business days, backed by coordinated disclosure. |
+| **INV-SLA-10** | **48h Security Response & 5-Day Triage SLA** | We aim to acknowledge security vulnerabilities within 48 hours and to triage them within 5 business days, backed by coordinated disclosure. |
 
 <a id="sec-14"></a><a id="bundles--partners"></a>
 ## Bundles & Partners

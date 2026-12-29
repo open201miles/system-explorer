@@ -179,11 +179,8 @@ class SystemExplorerMetadataTests(unittest.TestCase):
         for doc in (readme_en, readme_de):
             self.assertIn("version-0.4.2", doc)
             self.assertIn("actions/workflows/ci.yml", doc)
-            self.assertRegex(doc, r"Pytest-\d+%20(passed|bestanden)")
-            self.assertIn("Zero--Egress", doc)
             self.assertIn("Local--First", doc)
             self.assertIn("security%20sla-48h%20response%20%7C%205d%20triage", doc)
-            self.assertIn("third--party-100%25%20permissive", doc)
             self.assertNotIn("MARKETING-LOG.txt", doc)
             self.assertIn("CODE_OF_CONDUCT.md", doc)
             self.assertIn("code%20style-ruff", doc)

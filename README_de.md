@@ -4,17 +4,13 @@
 
 [![Version](https://img.shields.io/badge/version-0.4.2-blue.svg)](pyproject.toml)
 [![CI](https://github.com/open201miles/system-explorer/actions/workflows/ci.yml/badge.svg)](https://github.com/open201miles/system-explorer/actions/workflows/ci.yml)
-[![Pytest](https://img.shields.io/badge/Pytest-251%20passed-brightgreen.svg)](tests)
 [![Python 3.10 | 3.11 | 3.12 | 3.13](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue.svg)](pyproject.toml)
 [![Platforms](https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS-lightgrey.svg)](pyproject.toml)
-[![Privacy](https://img.shields.io/badge/privacy-100%25%20Offline%20%7C%20Zero--Egress-success.svg)](SECURITY.md)
 [![Security](https://img.shields.io/badge/security-Local--First%20%7C%20Fail--Closed-orange.svg)](SECURITY.md)
 [![Security SLA](https://img.shields.io/badge/security%20sla-48h%20response%20%7C%205d%20triage-blue.svg)](SECURITY.md)
-[![Third-Party Audited](https://img.shields.io/badge/third--party-100%25%20permissive-brightgreen.svg)](THIRD_PARTY_LICENSES.md)
 [![Level 1 SBOM](https://img.shields.io/badge/Level%201%20SBOM-Plain--Text-brightgreen.svg)](THIRD_PARTY_LICENSES.txt)
 [![Beitragsrichtlinie](https://img.shields.io/badge/Beitragsrichtlinie-Guide-blue.svg)](CONTRIBUTING.md)
 [![Dependabot](https://img.shields.io/badge/Dependabot-Aktiv-brightgreen.svg)](.github/dependabot.yml)
-[![Geprüft: 2026-11-14](https://img.shields.io/badge/Gepr%C3%BCft-2026--11--14-brightgreen.svg)](https://github.com/open201miles/system-explorer)
 [![Verhaltenskodex](https://img.shields.io/badge/Contributor%20Covenant-2.1-4baaaa.svg)](CODE_OF_CONDUCT.md)
 [![Code style: ruff](https://img.shields.io/badge/code%20style-ruff-000000.svg)](https://github.com/astral-sh/ruff)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
@@ -45,7 +41,7 @@ Coverage sichtbar. Eine Funktion ohne belegten Träger ist nicht bloß
 |---|---|---|---|
 | 01 | [Funktionen & Fähigkeiten](#sec-01) | [Features & Capabilities](#sec-01) | [`#sec-01`](#sec-01) |
 | 02 | [Zielgruppen & Auffindbarkeit](#sec-02) | [Target Personas & Discoverability](#sec-02) | [`#sec-02`](#sec-02) |
-| 03 | [Vergleichsmatrix vs. Alternativen](#sec-03) | [Comparative Matrix vs. Alternatives](#sec-03) | [`#sec-03`](#sec-03) |
+| 03 | [Eigenschaften im Überblick](#sec-03) | [At a glance](#sec-03) | [`#sec-03`](#sec-03) |
 | 04 | [Visuelle Systemarchitektur & Topologie](#sec-04) | [Visual Architecture & Topology](#sec-04) | [`#sec-04`](#sec-04) |
 | 05 | [Evidenzbasierter Auflösungs-Lebenszyklus](#sec-05) | [Evidence-Backed Resolution Lifecycle](#sec-05) | [`#sec-05`](#sec-05) |
 | 06 | [Schnellstart & CLI-Workflows](#sec-06) | [Quick Start & CLI Workflows](#sec-06) | [`#sec-06`](#sec-06) |
@@ -116,31 +112,25 @@ Coverage sichtbar. Eine Funktion ohne belegten Träger ist nicht bloß
 `system-explorer` richtet sich an autonome Agentenschwärme, Plattformentwickler und Sicherheitsprüfer, die kryptographische Gewissheit über verfügbare Systemfähigkeiten benötigen:
 
 - **[PERSONA-01] Entwickler autonomer KI-Agenten & Schwarm-Architekten**: Überprüfen, ob Werkzeuge, Skills und MCP-Endpunkte tatsächlich existieren und den geforderten Signaturen entsprechen, bevor Aufgaben delegiert werden – schützt vor Werkzeughalluzinationen und Konflikten.
-  * *High-Intent-Suchbegriffe*: `ai agent capability discovery tool`, `mcp endpoint verification python`, `tool hallucination prevention multi-agent`.
 - **[PERSONA-02] Enterprise-Systemarchitekten & SREs (Architecture Drift Detection)**: Erkennen architektonische Abweichungen (Drift) zwischen intendierten Systemmodellen (Soll-Funktionen) und realen Implementierungen (Funktionsträgern) über Repository-Grenzen hinweg.
-  * *High-Intent-Suchbegriffe*: `evidence-backed system cartography`, `architecture drift detection python`, `function carrier coverage analysis`.
 - **[PERSONA-03] Local-First- & Souveräne Softwareentwickler**: Analysieren Systemtopologien und periphere Softwareressourcen 100% offline ohne Cloud-Abhängigkeiten oder Telemetrie-Egress.
-  * *High-Intent-Suchbegriffe*: `local-first software system mapping`, `zero-egress architecture visualizer`, `offline system topology explorer`.
 - **[PERSONA-04] Sicherheits-, Compliance- & Governance-Auditoren**: Auditieren die Provenienz von Komponenten über Ed25519-signierte Actual-Self-Belege, SHA-256-Inhaltsprüfsummen, unprivilegierte Ausführung (`RunAsInvoker`) und 100% permissive Open-Source-Lizenzen.
-  * *High-Intent-Suchbegriffe*: `ed25519 signed capability receipts`, `open-source sbom verification python`, `unprivileged runasinvoker architecture`.
 
 <a id="sec-03"></a><a id="vergleichsmatrix--alternativen"></a>
-## Vergleichsmatrix & Alternativen
+## Eigenschaften im Überblick
 
-`system-explorer` verfolgt ein neuartiges Architekturparadigma im direkten Vergleich zu statischen Wikis, APM-Tracing-Plattformen, Graph-Datenbanken und gängigen Code-Lintern:
-
-| Dimension / Fähigkeit | system-explorer (ellmos-ai) | Statische Wikis / Dokumentation (Confluence / Markdown) | APM / Distributed Tracing (Datadog / Jaeger) | Graph-Datenbanken (Neo4j / Memgraph) | Generische Linter / Dependency-Checker |
-|:---|:---|:---|:---|:---|:---|
-| **Kartiermodell** | **Zweistufig: Soll-Funktionen vs. belegte Träger** | Statischer Text, driftet schnell von der Realität ab | Nur Laufzeit-HTTP/RPC-Netzwerk-Traces | Reine Graph-Kanten ohne Träger-/Funktionssemantik | Nur Paketbaum / Import-Graph |
-| **Evidenzbasis** | **SHA-256-Hashes, URIs & Ed25519-Signaturbelege** (`INV-EVID-02`, `INV-ED25519-07`) | Subjektive menschliche Behauptungen / Notizen | Unsignierte Telemetrie-Spans | Benutzerdefinierte Schemata | AST- / requirements.txt-Parsing |
-| **Drift-Erkennung** | **Automatisches Diffing von Soll vs. Ist-Coverage** (`INV-FAIL-03`) | ❌ Manuelle, fehleranfällige Revision | ⚠️ Nur Anomalien, kein Soll-Modell-Vergleich | ⚠️ Erfordert komplexe Cypher-Abfragen | ❌ Keine (prüft nur Syntax/Deps) |
-| **Netzwerk & Datenschutz** | **100% Local-First / Zero-Egress** (`INV-LOCAL-01`) | ❌ Cloud-SaaS oder interner Webserver | ❌ Massiver Telemetrie-Egress in Fremdclouds | Lokaler Daemon oder Cloud-Cluster | Lokale Ausführung |
-| **Evidenzspeicherung** | **Lokales SQLite mit URIs & Hashes (kein Rohpayload)** | Volltext-Artikel & Datei-Anhänge | Riesige SaaS-Log-/Trace-Speichermengen | Schwerer Graph-DB-Plattenverbrauch | Flüchtig / In-Memory |
-| **Ausführungs-Overhead** | **Begrenzter Scan mit Timeout & Transaktions-Rollback** (`INV-TIME-08`) | Schreib-/Lesezugriffe im Web | Permanenter Hintergrund-Daemon (CPU/RAM) | ⚠️ Hoher JVM- / Speicher-Overhead | Kurzer CLI-Aufruf |
-| **Multi-Host-Parität** | **Strikte Host-Trennung** (`WORKSTATION-LG` vs `ASUS-GEI`, `INV-SCOP-06`) | Ein globaler Arbeitsbereich | Verteilte Trace-Korrelation | Einzelner DB-Cluster | Host-agnostisch |
-| **Visualisierung** | **Native Mermaid-Diagramme, Sequenzabläufe & Web-UI** | Statisch eingebettete Bilder | Proprietäres Web-Dashboard | Graph-Explorer-Oberfläche | Terminal-Text |
-| **Agenten-/LLM-Readiness**| **Maschinenlesbare `llms.txt`, JSON-Export & CLI** | ⚠️ Token-intensives HTML-/Markdown-Scraping | ❌ Inkompatibel mit lokalen Agenten-Prompts | ❌ Komplexe Abfragesprache nötig | Terminal-JSON/Text |
-| **Rechteprofil** | **Unprivilegierter Benutzermodus (`RunAsInvoker`)** (`INV-NON-05`) | Benutzerrechte | Oft Root-/Agent-Daemon erforderlich | Service-Daemon | Benutzerprozess |
+| Dimension / Fähigkeit | system-explorer (ellmos-ai) |
+|:---|:---|
+| **Kartiermodell** | **Zweistufig: Soll-Funktionen vs. belegte Träger** |
+| **Evidenzbasis** | **SHA-256-Hashes, URIs & Ed25519-Signaturbelege** (`INV-EVID-02`, `INV-ED25519-07`) |
+| **Drift-Erkennung** | **Automatisches Diffing von Soll vs. Ist-Coverage** (`INV-FAIL-03`) |
+| **Netzwerk & Datenschutz** | **100% Local-First / Zero-Egress** (`INV-LOCAL-01`) |
+| **Evidenzspeicherung** | **Lokales SQLite mit URIs & Hashes (kein Rohpayload)** |
+| **Ausführungs-Overhead** | **Begrenzter Scan mit Timeout & Transaktions-Rollback** (`INV-TIME-08`) |
+| **Multi-Host-Parität** | **Strikte Host-Trennung** (`WORKSTATION-LG` vs `ASUS-GEI`, `INV-SCOP-06`) |
+| **Visualisierung** | **Native Mermaid-Diagramme, Sequenzabläufe & Web-UI** |
+| **Agenten-/LLM-Readiness**| **Maschinenlesbare `llms.txt`, JSON-Export & CLI** |
+| **Rechteprofil** | **Unprivilegierter Benutzermodus (`RunAsInvoker`)** (`INV-NON-05`) |
 
 <a id="sec-04"></a><a id="systemarchitektur"></a>
 ## Systemarchitektur
@@ -695,7 +685,7 @@ Capability-Vertrag und Decision-/Policy-Provenienz ergänzt.
 | **INV-ED25519-07** | **Kryptographische Belegintegrität** | Actual-Self- und Search-Authority-Belege erfordern gültige Ed25519-Signaturen, validiert gegen lokale inhaltgehashte Trust-Stores mit SHA-256-Schlüssel-Pinning. |
 | **INV-TIME-08** | **Begrenzte Scanzeit & Transaktionaler Rollback** | Scans unterliegen konfigurierbaren Fristen (Standard 300s). Root-Scans laufen in atomaren Transaktionen; Abbrüche rollen offene Wurzel-Transaktionen sauber zurück. |
 | **INV-CROSS-09** | **Plattformparität & Multi-Host-Sync-Resilienz** | Dateipfade und Manifestreferenzen sind über Windows, Linux und macOS normalisiert. Schutz vor Cloud-Sync-Konfliktdateien und Multi-Agent-Sperren. |
-| **INV-SLA-10** | **48h Sicherheitsreaktion & 5-Tage-Triage-SLA** | Sicherheitsmeldungen werden innerhalb von 48 Stunden bestätigt und innerhalb von 5 Werktagen formell bewertet, flankiert von koordinierter Offenlegung. |
+| **INV-SLA-10** | **48h Sicherheitsreaktion & 5-Tage-Triage-SLA** | Ziel ist, Sicherheitsmeldungen innerhalb von 48 Stunden zu bestätigen und innerhalb von 5 Werktagen zu bewerten, flankiert von koordinierter Offenlegung. |
 
 <a id="sec-14"></a><a id="bundles--partner"></a>
 ## Bundles & Partner

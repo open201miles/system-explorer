@@ -57,7 +57,7 @@ The 10 Governance and Runtime Invariants are mapped directly to supply chain and
 | `INV-ED25519-07` | **Cryptographic Receipt Integrity** | `cryptography` Ed25519 engine | Signed actual-self receipts verified against pinned public keys |
 | `INV-TIME-08` | **Bounded Scan Time & Rollback** | Transactional SQLite engine with time budget | Scans timeout gracefully and rollback uncommitted transactions cleanly |
 | `INV-CROSS-09` | **Cross-Platform Parity & Sync Defense** | `.gitignore`, multi-agent lock protocols | Excludes conflict copies (`*-conflict-*`) and respects canonical locks |
-| `INV-SLA-10` | **48h Response / 5d Triage SLA** | Security policy and maintainer contacts | Published commitments in `SECURITY.md`, `README.md`, `README_de.md` |
+| `INV-SLA-10` | **48h Response / 5d Triage SLA** | Security policy and maintainer contacts | Published goals in `SECURITY.md`, `README.md`, `README_de.md` |
 
 ---
 

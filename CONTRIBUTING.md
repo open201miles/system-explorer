@@ -56,7 +56,7 @@ Vor jedem Commit und Pull Request müssen folgende Tore lokal fehlerfrei durchla
 | `INV-ED25519-07`| **Cryptographic Receipt Integrity** | Ed25519-signierte Actual-Self Receipts werden gegen gepinnte öffentliche Schlüssel validiert. |
 | `INV-TIME-08` | **Bounded Scan Time & Rollback** | Transaktionale SQLite-Engine mit Time-Budgets; Abbrüche führen zu atomarem Rollback ohne Hot-Journal. |
 | `INV-CROSS-09` | **Cross-Platform Parity & Sync Defense** | `.gitignore` blockiert Sync-Konflikte, Host-Nebenstände und Locks; Pfade plattformübergreifend normalisiert. |
-| `INV-SLA-10` | **48h Response / 5d Triage SLA** | Verbindliche Sicherheitsreaktionszeiten mit 48h Erstprüfung und 5 Tagen Triage. |
+| `INV-SLA-10` | **48h Response / 5d Triage SLA** | Angestrebte Sicherheitsreaktionszeiten mit 48h Erstprüfung und 5 Tagen Triage. |
 
 ### Plan D Source of Truth & Entwicklungs-Workflow
 
@@ -145,7 +145,7 @@ Before submitting commits or pull requests, verify all local quality gates pass 
 | `INV-ED25519-07`| **Cryptographic Receipt Integrity** | Ed25519-signed actual-self receipts verified against pinned public keys. |
 | `INV-TIME-08` | **Bounded Scan Time & Rollback** | Transactional SQLite engine with time budget; scan interruptions roll back atomically. |
 | `INV-CROSS-09` | **Cross-Platform Parity & Sync Defense** | `.gitignore` excludes cloud sync conflict copies and respects canonical multi-agent locks. |
-| `INV-SLA-10` | **48h Response / 5d Triage SLA** | Security vulnerability response with 48h initial check and 5-day triage commitment. |
+| `INV-SLA-10` | **48h Response / 5d Triage SLA** | Security vulnerability response with 48h initial check and 5-day triage goal. |
 
 ### Plan D Source of Truth & Development Workflow
 
